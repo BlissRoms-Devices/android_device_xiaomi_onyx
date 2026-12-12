@@ -396,6 +396,16 @@
             ],
             "DefaultIndex": 0,
             "ResetOnInit": true
+        },
+        {
+            "Name": "sysClassKgslKgsl3d0MinClockMhz",
+            "Path": "/sys/class/kgsl/kgsl-3d0/min_clock_mhz",
+            "Values": [
+                "264",
+                "362"
+            ],
+            "DefaultIndex": 0,
+            "ResetOnInit": true
         }
     ],
     "Actions": [
@@ -445,6 +455,12 @@
             "PowerHint": "EXPENSIVE_RENDERING",
             "Node": "UclampFGMin",
             "Value": "30",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "EXPENSIVE_RENDERING",
+            "Node": "sysClassKgslKgsl3d0MinClockMhz",
+            "Value": "362",
             "Duration": 0
         },
         {
